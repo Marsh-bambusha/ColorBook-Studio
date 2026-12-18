@@ -1,0 +1,5 @@
+# Install compatible PyTorch separately. See docs or scripts/setup_inference.ps1.
+diffusers==0.43.0
+transformers==5.27.1
+accelerate==1.16.0
+safetensors==0.8.0

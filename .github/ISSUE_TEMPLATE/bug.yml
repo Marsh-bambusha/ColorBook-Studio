@@ -1,0 +1,17 @@
+name: Bug report
+description: Report a reproducible problem
+body:
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      description: Remove personal paths and book content from the report.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: ColorBook Studio version and operating system
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected and observed result

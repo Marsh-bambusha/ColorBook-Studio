@@ -1,0 +1,16 @@
+AGENTS.md
+PROJECT_SPEC.md
+PROJECT_STATE.md
+.venv/
+__pycache__/
+*.pyc
+.env
+*.sqlite*
+*.safetensors
+*.zip
+library/
+build/
+dist/
+*.spec
+scripts/acceptance.py
+scripts/review_acceptance.py
